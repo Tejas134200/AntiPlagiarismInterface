@@ -1,0 +1,128 @@
+.add-page {
+    min-height: 100vh;
+    padding: 120px 1rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.add-container {
+    width: 100%;
+    max-width: 720px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 2rem 2.2rem;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+}
+
+[data-theme="dark"] .add-container {
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.6);
+}
+
+.add-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+    text-align: center;
+}
+
+[data-theme="dark"] .add-title {
+    color: #e5e7eb;
+}
+
+.add-form {
+    display: grid;
+    gap: 1rem;
+}
+
+/* Inputs */
+.add-form input,
+.add-form textarea,
+.add-form select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.95rem;
+    outline: none;
+    transition: 0.2s ease;
+    background: rgba(255,255,255,0.9);
+    color: #1e293b;
+}
+
+.add-form input:focus,
+.add-form textarea:focus,
+.add-form select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+[data-theme="dark"] .add-form input,
+[data-theme="dark"] .add-form textarea,
+[data-theme="dark"] .add-form select {
+    background: rgba(2, 6, 23, 0.8);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: #e5e7eb;
+}
+
+[data-theme="dark"] .add-form input::placeholder,
+[data-theme="dark"] .add-form textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* Test Case Rows */
+.tc-heading {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+[data-theme="dark"] .tc-heading {
+    color: #cbd5f5;
+}
+
+.tc-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+/* Buttons */
+.add-tc {
+    background: transparent;
+    border: 1px dashed #2563eb;
+    color: #2563eb;
+    border-radius: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.add-tc:hover {
+    background: rgba(37, 99, 235, 0.08);
+}
+
+.submit-btn {
+    margin-top: 1rem;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+    transition: 0.2s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 35px rgba(37, 99, 235, 0.45);
+}
