@@ -57,7 +57,7 @@ function Navbar() {
                 </button>
             )}
 
-            <button className="admin-button" onClick={() => navigate('/questions')}>
+            <button className="admin-button" onClick={() => navigate('/admin')}>
               <ShieldCheck className="admin-icon" size={20} />
               <span>Admin Portal</span>
             </button>

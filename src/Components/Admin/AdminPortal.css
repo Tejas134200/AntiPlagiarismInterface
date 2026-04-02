@@ -1,0 +1,70 @@
+.admin-page {
+  min-height: 100vh;
+  padding: 120px 1rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.admin-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  color: #1e293b;
+}
+
+[data-theme="dark"] .admin-title {
+  color: #e5e7eb;
+}
+
+/* Grid */
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Cards */
+.admin-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.admin-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+}
+
+/* Dark Mode */
+[data-theme="dark"] .admin-card {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* Icon */
+.admin-icon {
+  margin-bottom: 12px;
+  color: #2563eb;
+}
+
+[data-theme="dark"] .admin-icon {
+  color: #60a5fa;
+}
+
+/* Text */
+.admin-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+[data-theme="dark"] .admin-card h3 {
+  color: #e5e7eb;
+}

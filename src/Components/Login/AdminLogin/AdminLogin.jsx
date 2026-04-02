@@ -21,7 +21,7 @@ export default function AdminLogin() {
 
         if (res.ok) {
             localStorage.setItem("token", data.token);
-            navigate("/questions");
+            navigate("/admin");
         } else {
             alert(data.error || "Login failed");
         }

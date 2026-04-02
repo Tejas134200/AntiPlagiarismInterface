@@ -9,6 +9,9 @@ import AdminRoute from './Routes/AdminRoute.jsx';
 import StudentLogin from './Components/Login/StudentLogin/StudentLogin.jsx';
 import QuestionA from './Components/Question/HomeQu.jsx';
 import SolvePage from './Components/SolvePage/SolvePage.jsx';
+import AdminPortal from './Components/Admin/AdminPortal.jsx';
+import Students from './Components/Admin/Students/Students.jsx';
+import AddStudent from './Components/Admin/Students/AddStudent/AddStudent.jsx';
 
 function App() {
 
@@ -19,7 +22,10 @@ function App() {
             <Router>
                 <Routes>
                     <Route path="/" element={<Home />} />
-                    <Route path="/questions" element={<AdminRoute> <Questions /> </AdminRoute>} />
+                    <Route path="/admin" element={<AdminRoute><AdminPortal/></AdminRoute>}/>
+                    <Route path="/admin/students" element={<AdminRoute><Students/></AdminRoute>}/>
+                    <Route path="/admin/students/add" element={<AdminRoute><AddStudent/></AdminRoute>}/>
+                    <Route path="/admin/questions" element={<AdminRoute> <Questions /> </AdminRoute>} />
                     <Route path="/questions/add" element={<AdminRoute><AddQuestion/></AdminRoute>} />
                     <Route path="/auth/AdminLogin" element={<AdminLogin/>} />
                     <Route path="/auth/StudentLogin" element={<StudentLogin/>} />
