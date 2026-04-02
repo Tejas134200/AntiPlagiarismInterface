@@ -1,16 +1,39 @@
-# React + Vite
+# 🛡️ Anti-Plagiarism Interface (API)
+ 
+A full-stack web platform for conducting **integrity-verified coding assessments** with real-time plagiarism detection, a live code editor, and student/admin dashboards.
+ 
+---
+ 
+## 🚀 Features
+ 
+- **Live Code Editor** — Write and run code in 10+ languages directly in the browser
+- **Plagiarism Detection** — AI-powered analysis on every submission
+- **Timed Assessments** — Proctored tests with auto-submit
+- **Practice Mode** — Curated DSA problems with editorial solutions
+- **Admin Portal** — Manage tests, view results, and flag suspicious submissions
+- **Leaderboards** — Real-time student rankings
+- **Dark / Light Mode** — Fully themed UI
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+| Layer | Tech |
+|-------|------|
+| Frontend | React.js, CSS3 |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| Auth | JWT |
+| Code Execution | Judge0 API |
+ 
+---
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 👤 Author
+ 
+**Tejas Pokalwar**  
+Final Year CSE · MERN Stack · DSA · AI
+ 
+---
+ 
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ 
