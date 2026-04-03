@@ -7,7 +7,7 @@ import { useTheme } from "../../ThemeContext.jsx";
 
 function Navbar() {
   const navigate = useNavigate();
-  const isLoggedIn = localStorage.getItem("token")||localStorage.getItem("Student_Token");
+  const isLoggedIn = localStorage.getItem("token") || localStorage.getItem("Student_Token");
   const { theme, toggleTheme } = useTheme();
 
   const handleLogout = () => {
@@ -16,63 +16,74 @@ function Navbar() {
   };
 
   return (
-      <nav className="navbar">
-        <div className="navbar-container">
-          {/* Logo */}
-          <div className="logo-container" onClick={() => navigate('/')}>
-            <div className="logo-orb">
-              <div className="logo-orb-inner">
-                <Code2 className="logo-icon" size={28} />
-                <div className="logo-orb-ring"></div>
-                <ScanEye className="logo-icon-secondary" size={14} />
-                <LockKeyhole className="logo-icon-tertiary" size={10} />
-              </div>
-            </div>
-            <div className="logo-text">
-              <span className="logo-title">API</span>
-              <span className="logo-subtitle">ANTI PLAGIARISM INTERFACE</span>
+    <nav className="navbar">
+      <div className="navbar-container">
+
+        {/* Logo */}
+        <div className="logo-container" onClick={() => navigate('/')}>
+          <div className="logo-orb">
+            <div className="logo-orb-inner">
+              <Code2 className="logo-icon" size={22} />
+              <div className="logo-orb-ring"></div>
+              <ScanEye className="logo-icon-secondary" size={12} />
+              <LockKeyhole className="logo-icon-tertiary" size={9} />
             </div>
           </div>
-
-          <div className="nav-buttons">
-            <button className="nav-button" onClick={() => navigate('/')}>
-              <Home className="nav-icon" size={20} />
-              <span>Home</span>
-            </button>
-
-            <button className="nav-button theme-toggle-button" onClick={toggleTheme}>
-              {theme === "dark" ? <Sun className="nav-icon" size={20} /> : <Moon className="nav-icon" size={20} />}
-              <span>{theme === "dark" ? 'Light Mode' : 'Dark Mode'}</span>
-            </button>
-
-            {isLoggedIn ? (
-                <button className="nav-button" onClick={handleLogout}>
-                  <LogOut className="nav-icon" size={20} />
-                  <span>Logout</span>
-                </button>
-            ) : (
-                <button className="nav-button" onClick={() => navigate('/auth/StudentLogin')}>
-                  <LogIn className="nav-icon" size={20} />
-                  <span>Login</span>
-                </button>
-            )}
-
-            <button className="admin-button" onClick={() => navigate('/admin')}>
-              <ShieldCheck className="admin-icon" size={20} />
-              <span>Admin Portal</span>
-            </button>
-
-            <div className="college-logo">
-              <img
-                  src={pic}
-                  alt="College Logo"
-                  className="college-logo-img"
-                  onClick={() => window.open("https://pict.edu", "_blank")}
-              />
-            </div>
+          <div className="logo-text">
+            <span className="logo-title">API</span>
+            <span className="logo-subtitle">Anti Plagiarism Interface</span>
           </div>
         </div>
-      </nav>
+
+        {/* Nav Buttons */}
+        <div className="nav-buttons">
+
+          <button className="nav-button" onClick={() => navigate('/')}>
+            <Home className="nav-icon" size={18} />
+            <span>Home</span>
+          </button>
+
+          <button className="nav-button theme-toggle-button" onClick={toggleTheme}>
+            {theme === "dark"
+              ? <Sun className="nav-icon" size={18} />
+              : <Moon className="nav-icon" size={18} />
+            }
+            <span>{theme === "dark" ? 'Light' : 'Dark'}</span>
+          </button>
+
+          {isLoggedIn ? (
+            <button className="nav-button" onClick={handleLogout}>
+              <LogOut className="nav-icon" size={18} />
+              <span>Logout</span>
+            </button>
+          ) : (
+            <button className="nav-button" onClick={() => navigate('/auth/StudentLogin')}>
+              <LogIn className="nav-icon" size={18} />
+              <span>Login</span>
+            </button>
+          )}
+
+          <div className="nav-divider" />
+
+          <button className="admin-button" onClick={() => navigate('/admin')}>
+            <ShieldCheck className="admin-icon" size={18} />
+            <span>Admin Portal</span>
+          </button>
+
+          <div
+            className="college-logo"
+            onClick={() => window.open("https://pict.edu", "_blank")}
+          >
+            <img
+              src={pic}
+              alt="College Logo"
+              className="college-logo-img"
+            />
+          </div>
+
+        </div>
+      </div>
+    </nav>
   );
 }
 
