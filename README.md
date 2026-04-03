@@ -24,7 +24,7 @@ A full-stack web platform for conducting **integrity-verified coding assessments
 | Backend | Node.js, Express.js |
 | Database | MongoDB |
 | Auth | JWT |
-| Code Execution | Judge0 API |
+| Code Execution | API_CodeExection |
  
 ---
 
